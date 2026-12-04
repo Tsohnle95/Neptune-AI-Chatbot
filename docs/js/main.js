@@ -22,7 +22,6 @@ let dropDownSvgArrow = document.querySelector('.dropdown-arrow');
 dropButton.addEventListener('click', (event) => {
   dropMenu.classList.toggle('d-none');
   dropDownSvgArrow.classList.toggle('rotate');
-
 })
 
 
